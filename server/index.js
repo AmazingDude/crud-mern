@@ -7,7 +7,7 @@ const userModel = require("./models/Users");
 
 const app = express();
 
-app.use(cors({ origin: "https://crud-mern-nu-six.vercel.app/" }));
+app.use(cors({ origin: "https://crud-mern-nu-six.vercel.app" }));
 app.use(express.json());
 
 mongoose.connect(process.env.MONGO_URI, {
