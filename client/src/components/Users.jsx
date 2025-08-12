@@ -24,12 +24,12 @@ function Users() {
 	}, []);
 
 	return (
-		<section className="flex h-[100vh] justify-center items-center bg-gray-900">
-			<div className="bg-gray-800 rounded-3xl p-5 text-gray-100">
+		<section className="flex h-[100vh] justify-center items-center bg-neutral-900">
+			<div className="bg-neutral-800 rounded-3xl p-5 text-neutral-100">
 				<div className="mb-3">
 					<Link
 						to="/create"
-						className="bg-gray-100 px-2 py-1.5 text-black rounded-xl hover:bg-gray-300 transition duration-150"
+						className="bg-neutral-100 px-2 py-1.5 text-black rounded-xl hover:bg-neutral-300 transition duration-150"
 					>
 						Add +
 					</Link>
@@ -54,12 +54,12 @@ function Users() {
 										<div className="flex gap-0.5">
 											<Link
 												to={`/update/${user._id}`}
-												className="text-sm rounded-bl-lg rounded-tl-lg  px-2 py-1 bg-gray-600 hover:bg-gray-50 hover:text-black transition duration-150"
+												className="text-sm rounded-bl-lg rounded-tl-lg  px-2 py-1 bg-neutral-600 hover:bg-neutral-50 hover:text-black transition duration-150"
 											>
 												Edit
 											</Link>
 											<button
-												className="text-sm rounded-br-lg rounded-tr-lg  px-2 py-1 bg-gray-600 hover:bg-gray-50 hover:text-black transition duration-150"
+												className="text-sm rounded-br-lg rounded-tr-lg  px-2 py-1 bg-neutral-600 hover:bg-neutral-50 hover:text-black transition duration-150"
 												onClick={(e) => handleDelete(user._id)}
 											>
 												Delete
