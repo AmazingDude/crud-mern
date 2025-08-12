@@ -8,7 +8,7 @@ function Users() {
 
 	const handleDelete = (id) => {
 		axios
-			.delete("http://localhost:3001/deleteUser/" + id)
+			.delete("https://crud-mern-34nb.onrender.com/deleteUser/" + id)
 			.then((res) => {
 				console.log(res);
 				window.location.reload();
@@ -18,7 +18,7 @@ function Users() {
 
 	useEffect(() => {
 		axios
-			.get("http://localhost:3001")
+			.get("https://crud-mern-34nb.onrender.com")
 			.then((result) => setUsers(result.data))
 			.catch((err) => console.log(err));
 	}, []);
